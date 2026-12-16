@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pradeepa S | Portfolio</title>
+    <!-- Tailwind CSS CDN for simple, clean styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        html {
+            scroll-behavior: smooth;
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-slate-950 text-slate-200 antialiased">
+
+    <!-- ================= SIMPLE NAVIGATION BAR ================= -->
+    <header class="sticky top-0 z-50 bg-slate-950 border-b border-slate-800">
+        <div class="max-w-5xl mx-auto px-6 h-16 flex items-center justify-between">
+            <a href="#" class="text-lg font-bold text-white tracking-wide">PRADEEPA S</a>
+
+            <!-- Desktop Menu -->
+            <nav class="hidden md:flex items-center gap-6 text-sm text-slate-300">
+                <a href="#objective" class="hover:text-white">Objective</a>
+                <a href="#education" class="hover:text-white">Education</a>
+                <a href="#skills" class="hover:text-white">Skills</a>
+                <a href="#projects" class="hover:text-white">Projects</a>
+                <a href="#experience" class="hover:text-white">Experience</a>
+                <a href="#contact" class="px-4 py-2 rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white font-medium">Contact</a>
+            </nav>
+
+            <!-- Mobile Menu Toggle -->
+            <button id="menu-btn" aria-label="Toggle Menu" class="md:hidden px-3 py-1.5 rounded-lg border border-slate-700 text-sm text-slate-300">
+                Menu
+            </button>
+        </div>
+
+        <!-- Mobile Menu -->
+        <nav id="mobile-menu" class="hidden md:hidden bg-slate-900 border-b border-slate-800 px-6 py-4 space-y-3 text-sm">
+            <a href="#objective" class="block text-slate-300 hover:text-white">Objective</a>
+            <a href="#education" class="block text-slate-300 hover:text-white">Education</a>
+            <a href="#skills" class="block text-slate-300 hover:text-white">Skills</a>
+            <a href="#projects" class="block text-slate-300 hover:text-white">Projects</a>
+            <a href="#experience" class="block text-slate-300 hover:text-white">Experience</a>
+            <a href="#contact" class="block text-indigo-400 font-medium">Contact</a>
+        </nav>
+    </header>
+
+    <!-- ================= SOLID DARK HERO SECTION ================= -->
+    <section class="py-20 px-6 border-b border-slate-900 bg-slate-950">
+        <div class="max-w-4xl mx-auto text-center">
+            <h1 class="text-4xl sm:text-5xl font-bold text-white mb-3">PRADEEPA S</h1>
+            <p class="text-lg sm:text-xl text-indigo-400 font-medium mb-6">
+                MCA Student | Web Developer &amp; Data Analytics Enthusiast
+            </p>
+
+            <!-- Contact & Location Details -->
+            <div class="flex flex-wrap justify-center gap-3 text-sm text-slate-300 mb-8">
+                <span class="px-3.5 py-1.5 rounded-lg bg-slate-900 border border-slate-800">
+                    +91 9884264522
+                </span>
+                <a href="mailto:saravananpradeepa750@gmail.com" class="px-3.5 py-1.5 rounded-lg bg-slate-900 border border-slate-800 hover:border-indigo-500">
+                    saravananpradeepa750@gmail.com
+                </a>
+                <span class="px-3.5 py-1.5 rounded-lg bg-slate-900 border border-slate-800">
+                    Palakurichy, Trichy, Tamilnadu
+                </span>
+            </div>
+
+            <!-- Action & Social Links -->
+            <div class="flex flex-wrap justify-center gap-4">
+                <a href="https://www.linkedin.com/in/pradeepasaravanan" target="_blank" rel="noopener noreferrer" class="px-6 py-3 rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white text-sm font-medium">
+                    LinkedIn Profile
+                </a>
+                <a href="https://github.com/S-Pradeepa2005" target="_blank" rel="noopener noreferrer" class="px-6 py-3 rounded-lg bg-slate-900 hover:bg-slate-800 border border-slate-700 text-slate-200 text-sm font-medium">
+                    GitHub Profile
+                </a>
+                <a href="#contact" class="px-6 py-3 rounded-lg bg-slate-900 hover:bg-slate-800 border border-slate-700 text-slate-200 text-sm font-medium">
+                    Contact Me
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= CAREER OBJECTIVE ================= -->
+    <section id="objective" class="py-16 px-6 border-b border-slate-900">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-2xl font-bold text-white mb-4">Career Objective</h2>
+            <div class="p-6 rounded-xl bg-slate-900 border border-slate-800 text-slate-300 leading-relaxed">
+                Motivated MCA student with a strong passion for technology and web development, seeking a position to leverage my technical skills, creativity, and dedication to contribute to organizational goals while gaining valuable industry experience.
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= EDUCATION ================= -->
+    <section id="education" class="py-16 px-6 border-b border-slate-900">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-2xl font-bold text-white mb-6">Education</h2>
+            <div class="space-y-4">
+                <!-- MCA -->
+                <div class="p-6 rounded-xl bg-slate-900 border border-slate-800 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                    <div>
+                        <h3 class="text-lg font-semibold text-white">MCA (Master of Computer Applications)</h3>
+                        <p class="text-slate-300 text-sm">Shrimati Indira Gandhi College, Tiruchirappalli</p>
+                        <p class="text-slate-400 text-xs mt-1">Bharathidasan University</p>
+                    </div>
+                    <span class="px-3 py-1 rounded-lg bg-indigo-500/10 text-indigo-400 text-xs font-medium w-fit">
+                        2025 – Present
+                    </span>
+                </div>
+
+                <!-- BCA -->
+                <div class="p-6 rounded-xl bg-slate-900 border border-slate-800 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                    <div>
+                        <h3 class="text-lg font-semibold text-white">BCA (Bachelor of Computer Applications)</h3>
+                        <p class="text-slate-300 text-sm">Sacred Heart College of Arts and Science</p>
+                        <p class="text-slate-400 text-xs mt-1">Madurai Kamaraj University • Percentage: 75%</p>
+                    </div>
+                    <span class="px-3 py-1 rounded-lg bg-slate-800 text-slate-300 text-xs font-medium w-fit">
+                        2022 – 2025
+                    </span>
+                </div>
+
+                <!-- HSC -->
+                <div class="p-6 rounded-xl bg-slate-900 border border-slate-800 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                    <div>
+                        <h3 class="text-lg font-semibold text-white">HSC (Higher Secondary)</h3>
+                        <p class="text-slate-300 text-sm">Justin Girls Higher Secondary School</p>
+                        <p class="text-slate-400 text-xs mt-1">Percentage: 76%</p>
+                    </div>
+                    <span class="px-3 py-1 rounded-lg bg-slate-800 text-slate-300 text-xs font-medium w-fit">
+                        2022
+                    </span>
+                </div>
+
+                <!-- SSLC -->
+                <div class="p-6 rounded-xl bg-slate-900 border border-slate-800 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                    <div>
+                        <h3 class="text-lg font-semibold text-white">SSLC</h3>
+                        <p class="text-slate-300 text-sm">Justin Girls Higher Secondary School</p>
+                        <p class="text-slate-400 text-xs mt-1">Percentage: 60%</p>
+                    </div>
+                    <span class="px-3 py-1 rounded-lg bg-slate-800 text-slate-300 text-xs font-medium w-fit">
+                        2020
+                    </span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= TECHNICAL & DOMAIN SKILLS ================= -->
+    <section id="skills" class="py-16 px-6 border-b border-slate-900">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-2xl font-bold text-white mb-6">Skills &amp; Competencies</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Domain Skills -->
+                <div class="p-6 rounded-xl bg-slate-900 border border-slate-800">
+                    <h3 class="text-base font-semibold text-indigo-400 mb-4">Domain Skills</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1.5 rounded-lg bg-slate-800 text-sm text-slate-200">Power BI</span>
+                        <span class="px-3 py-1.5 rounded-lg bg-slate-800 text-sm text-slate-200">HTML</span>
+                        <span class="px-3 py-1.5 rounded-lg bg-slate-800 text-sm text-slate-200">CSS</span>
+                        <span class="px-3 py-1.5 rounded-lg bg-slate-800 text-sm text-slate-200">JavaScript</span>
+                    </div>
+                </div>
+
+                <!-- Computer Skills -->
+                <div class="p-6 rounded-xl bg-slate-900 border border-slate-800">
+                    <h3 class="text-base font-semibold text-indigo-400 mb-4">Computer Skills</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1.5 rounded-lg bg-slate-800 text-sm text-slate-200">MS Excel</span>
+                        <span class="px-3 py-1.5 rounded-lg bg-slate-800 text-sm text-slate-200">MS Word</span>
+                        <span class="px-3 py-1.5 rounded-lg bg-slate-800 text-sm text-slate-200">PowerPoint</span>
+                    </div>
+                </div>
+
+                <!-- Professional Competencies -->
+                <div class="p-6 rounded-xl bg-slate-900 border border-slate-800">
+                    <h3 class="text-base font-semibold text-indigo-400 mb-4">Professional Competencies</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1.5 rounded-lg bg-slate-800 text-sm text-slate-200">Problem Solving</span>
+                        <span class="px-3 py-1.5 rounded-lg bg-slate-800 text-sm text-slate-200">Teamwork</span>
+                        <span class="px-3 py-1.5 rounded-lg bg-slate-800 text-sm text-slate-200">Time &amp; Priority Management</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= PROJECTS ================= -->
+    <section id="projects" class="py-16 px-6 border-b border-slate-900">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-2xl font-bold text-white mb-6">Projects</h2>
+            <div class="p-6 rounded-xl bg-slate-900 border border-slate-800">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3">
+                    <h3 class="text-xl font-semibold text-white">File Transfer Cryptography Techniques</h3>
+                    <div class="flex gap-2">
+                        <span class="px-3 py-1 rounded-lg bg-indigo-500/10 text-indigo-400 text-xs font-medium">PHP</span>
+                        <span class="px-3 py-1 rounded-lg bg-indigo-500/10 text-indigo-400 text-xs font-medium">Java</span>
+                    </div>
+                </div>
+                <p class="text-slate-300 text-sm leading-relaxed">
+                    Implements secure file transfer by combining asymmetric cryptography for key exchange with symmetric cryptography for fast data encryption, isolating security protocols from the underlying network transport layer.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= INTERNSHIP & CERTIFICATIONS ================= -->
+    <section id="experience" class="py-16 px-6 border-b border-slate-900">
+        <div class="max-w-4xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-8">
+            <!-- Internship -->
+            <div>
+                <h2 class="text-2xl font-bold text-white mb-6">Internship</h2>
+                <div class="p-6 rounded-xl bg-slate-900 border border-slate-800">
+                    <span class="inline-block px-3 py-1 rounded-lg bg-indigo-500/10 text-indigo-400 text-xs font-medium mb-3">
+                        Aug 2026 – Sep 2026
+                    </span>
+                    <h3 class="text-lg font-semibold text-white">CodeAlpha – Virtual Internship Program</h3>
+                    <p class="text-sm text-slate-300 mt-1">Domain: Data Analytics (Online)</p>
+                </div>
+            </div>
+
+            <!-- Certifications -->
+            <div>
+                <h2 class="text-2xl font-bold text-white mb-6">Certifications</h2>
+                <div class="space-y-3">
+                    <div class="p-4 rounded-xl bg-slate-900 border border-slate-800">
+                        <h3 class="text-sm font-semibold text-white">Artificial Intelligence with Machine Learning</h3>
+                        <p class="text-xs text-slate-400 mt-1">Oracle • 2026</p>
+                    </div>
+                    <div class="p-4 rounded-xl bg-slate-900 border border-slate-800">
+                        <h3 class="text-sm font-semibold text-white">Describe the concepts of cybersecurity</h3>
+                        <p class="text-xs text-slate-400 mt-1">Microsoft • 2025</p>
+                    </div>
+                    <div class="p-4 rounded-xl bg-slate-900 border border-slate-800">
+                        <h3 class="text-sm font-semibold text-white">AI and Gen AI Basics</h3>
+                        <p class="text-xs text-slate-400 mt-1">Microsoft • 2025</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= CONTACT SECTION ================= -->
+    <section id="contact" class="py-16 px-6">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-2xl font-bold text-white mb-6">Contact</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Contact Info -->
+                <div class="space-y-4 text-sm">
+                    <div class="p-4 rounded-xl bg-slate-900 border border-slate-800">
+                        <p class="text-slate-400 text-xs mb-1">Phone</p>
+                        <a href="tel:+919884264522" class="text-white font-medium hover:text-indigo-400">+91 9884264522</a>
+                    </div>
+                    <div class="p-4 rounded-xl bg-slate-900 border border-slate-800">
+                        <p class="text-slate-400 text-xs mb-1">Email</p>
+                        <a href="mailto:saravananpradeepa750@gmail.com" class="text-white font-medium hover:text-indigo-400 break-all">saravananpradeepa750@gmail.com</a>
+                    </div>
+                    <div class="p-4 rounded-xl bg-slate-900 border border-slate-800">
+                        <p class="text-slate-400 text-xs mb-1">Location</p>
+                        <p class="text-white font-medium">Palakurichy, Trichy, Tamilnadu</p>
+                    </div>
+                </div>
+
+                <!-- Simple Contact Form -->
+                <form id="contact-form" class="p-6 rounded-xl bg-slate-900 border border-slate-800 space-y-4">
+                    <div>
+                        <label for="name" class="block text-sm text-slate-300 mb-1">Name</label>
+                        <input type="text" id="name" required placeholder="Your Name" class="w-full px-3.5 py-2.5 rounded-lg bg-slate-950 border border-slate-800 text-white text-sm focus:outline-none focus:border-indigo-500">
+                    </div>
+                    <div>
+                        <label for="email" class="block text-sm text-slate-300 mb-1">Email</label>
+                        <input type="email" id="email" required placeholder="Your Email" class="w-full px-3.5 py-2.5 rounded-lg bg-slate-950 border border-slate-800 text-white text-sm focus:outline-none focus:border-indigo-500">
+                    </div>
+                    <div>
+                        <label for="message" class="block text-sm text-slate-300 mb-1">Message</label>
+                        <textarea id="message" rows="3" required placeholder="Your Message" class="w-full px-3.5 py-2.5 rounded-lg bg-slate-950 border border-slate-800 text-white text-sm focus:outline-none focus:border-indigo-500"></textarea>
+                    </div>
+                    <button type="submit" class="w-full py-2.5 rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white text-sm font-medium">
+                        Send Message
+                    </button>
+                    <p id="form-status" class="hidden text-xs text-emerald-400 pt-1"></p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="py-8 px-6 border-t border-slate-900 text-center text-xs text-slate-500">
+        © 2026 Pradeepa S. All rights reserved.
+    </footer>
+
+    <!-- ================= MINIMAL JAVASCRIPT ================= -->
+    <script>
+        // Toggle mobile menu
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Handle contact form submission
+        const contactForm = document.getElementById('contact-form');
+        const formStatus = document.getElementById('form-status');
+        contactForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            const name = document.getElementById('name').value.trim();
+            formStatus.textContent = `Thank you, ${name}! Your message has been sent.`;
+            formStatus.classList.remove('hidden');
+            contactForm.reset();
+        });
+    </script>
+</body>
+</html>
